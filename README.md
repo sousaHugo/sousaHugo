@@ -1,16 +1,60 @@
-## Hi there 👋
+Hi, I’m Hugo 👋
 
-<!--
-**sousaHugo/sousaHugo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Backend Developer | .NET | Cloud | AI Engineering
 
-Here are some ideas to get you started:
+Senior Software Developer with 10+ years of experience designing and building backend applications, APIs and distributed systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main focus is the .NET ecosystem, cloud-native architectures and building reliable, maintainable software.
+
+I’m also exploring AI Engineering, LLM integrations and autonomous agents.
+
+🛠️ Tech Stack
+
+Backend
+
+* C#, .NET, ASP.NET Core
+* REST APIs, gRPC, Entity Framework Core
+* SQL Server, PostgreSQL
+
+Architecture & Engineering
+
+* Clean Architecture
+* Vertical Slice Architecture
+* CQRS
+* Domain-Driven Design
+* Event-Driven Architecture
+
+Cloud & DevOps
+
+* AWS
+* Docker
+* GitHub Actions
+* CI/CD
+* OpenTelemetry
+
+AI Engineering
+
+* LLMs
+* AI Agents
+* Function Calling
+* Model Context Protocol (MCP)
+
+🚀 Featured Projects
+
+Coming soon:
+
+* .NET Engineering Samples
+* AgentLab – AI Agents with .NET
+* Modern .NET API
+* Event-Driven Architecture Examples
+
+📚 Currently Exploring
+
+* AI Agent Development
+* MCP and AI Tool Integration
+* Modern .NET Ecosystem
+* Cloud-Native Architectures
+
+🤝 Let’s Connect
+
+LinkedIn
