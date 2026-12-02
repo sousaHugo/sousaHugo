@@ -1,84 +1,111 @@
 
-<!-- HEADER -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E40AF&height=180&section=header&text=Hugo%20Sousa&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Senior%20Backend%20Developer%20%7C%20.NET%20%7C%20Cloud%20%7C%20AI&descSize=16&descAlignY=65&descColor=CBD5E1" width="100%" />
+  <!-- HEADER -->
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:172554,100:1D4ED8&height=200&section=header&text=Hugo%20Sousa&fontSize=52&fontColor=FFFFFF&fontAlignY=40&desc=Senior%20Backend%20Developer&descSize=18&descAlignY=62&descColor=BFDBFE"
+    width="100%"
+  />
 
+  <!-- CONTACT -->
   <p>
     <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
     <a href="mailto:YOUR-EMAIL">
-      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+      <img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
   </p>
 
 </div>
 
-<!-- INTRODUCTION -->
+<!-- ABOUT -->
 ## 👋 About Me
 
-I'm a Senior Backend Developer with 10+ years of experience building backend systems, APIs and cloud-based solutions.
+Senior Backend Developer with **10+ years of experience** designing and building backend applications, APIs and distributed systems.
 
-I enjoy designing maintainable software, exploring architectural patterns and understanding how things work under the hood.
+Passionate about software architecture, clean code, cloud technologies and continuous learning.
 
-- 💻 Focused on **C# and modern .NET**
-- ☁️ Experienced with **AWS and cloud-native architectures**
-- 🏗️ Interested in **Clean Architecture, Vertical Slice and distributed systems**
-- 🤖 Exploring **AI Engineering, LLMs and autonomous agents**
-- 📚 Always learning and sharing practical engineering examples
+I enjoy exploring engineering concepts, understanding trade-offs and building practical solutions that solve real-world problems.
 
 ---
 
-<!-- TECH STACK -->
+<!-- TECHNOLOGY STACK -->
 ## 🛠️ Technology Stack
 
 <div align="center">
 
-  <h3>Backend</h3>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis,rabbitmq" />
+  **Languages & Backend**
 
-  <h3>Cloud & DevOps</h3>
-  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,linux" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C# and .NET"/>
 
-  <h3>Tools & Technologies</h3>
-  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,postman" />
+  <br/><br/>
+
+  **Databases & Messaging**
+
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,rabbitmq" alt="Databases and messaging"/>
+
+  <br/><br/>
+
+  **Cloud & DevOps**
+
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,linux" alt="Cloud and DevOps"/>
+
+  <br/><br/>
+
+  **Tools**
+
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,postman" alt="Development tools"/>
 
 </div>
 
 ---
 
-<!-- FEATURED PROJECTS -->
-## 🚀 Featured Projects
+<!-- ENGINEERING INTERESTS -->
+## 🏗️ Engineering Interests
 
-| Project | Description | Technologies |
-|---|---|---|
-| [AgentLab](https://github.com/YOUR-USERNAME/AgentLab) | Practical experiments with AI agents, function calling and structured outputs | .NET, AI, Ollama |
-| [Modern .NET API](https://github.com/YOUR-USERNAME/modern-dotnet-api) | A production-oriented REST API demonstrating modern .NET practices | .NET, PostgreSQL, Docker |
-| [CQRS Examples](https://github.com/YOUR-USERNAME/dotnet-cqrs-examples) | Practical CQRS implementations, comparing custom solutions and libraries | C#, .NET |
-| [Event-Driven Architecture](https://github.com/YOUR-USERNAME/event-driven-order-processing) | Messaging, retries, idempotency and reliable event processing | .NET, RabbitMQ |
+<div align="center">
+
+  | Area | Interests |
+  |:---|:---|
+  | **Architecture** | Clean Architecture, Vertical Slice, DDD |
+  | **Design Patterns** | CQRS, Mediator, Repository, Outbox |
+  | **Backend** | REST APIs, gRPC, Distributed Systems |
+  | **Cloud** | AWS, Cloud-Native Applications |
+  | **Quality** | Testing, Observability, Performance |
+  | **AI Engineering** | LLMs, AI Agents, Function Calling, MCP |
+
+</div>
 
 ---
 
 <!-- CURRENT FOCUS -->
 ## 🔭 Currently Exploring
 
-- AI Agents and multi-agent architectures
+- Modern .NET and software architecture
+- AI Engineering and autonomous agents
 - Model Context Protocol (MCP)
-- LLM integration in .NET applications
-- Distributed systems and event-driven architecture
-- Advanced .NET architecture and performance
+- LLM integration in backend applications
+- Distributed systems and event-driven architectures
 
 ---
 
-<!-- GITHUB STATS -->
-## 📊 GitHub Statistics
+<!-- GITHUB ACTIVITY -->
+## 📊 GitHub Activity
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github"
+    height="165"
+    alt="GitHub statistics"
+  />
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&theme=tokyonight"
+    height="165"
+    alt="Most used languages"
+  />
 
 </div>
 
@@ -87,8 +114,13 @@ I enjoy designing maintainable software, exploring architectural patterns and un
 <!-- FOOTER -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E40AF,100:0F172A&height=90&section=footer" width="100%" />
+  <p>
+    <i>Always learning. Always building. Always improving.</i>
+  </p>
 
-  **Building things, learning continuously, and sharing the journey.**
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:1D4ED8,100:0B1220&height=90&section=footer"
+    width="100%"
+  />
 
 </div>
